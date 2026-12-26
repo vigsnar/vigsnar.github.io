@@ -1,12 +1,12 @@
 :root{color-scheme:dark;--bg:#16191c;--fg:#e4e7e9;--muted:#a0a9b0;--line:#31373c;--accent:#f0949c}
 *{box-sizing:border-box}
-html{scroll-padding-top:1rem}
+html{scroll-padding-top:3.5rem}
 body{margin:0 auto;max-width:50rem;padding:0 1.25rem 3rem;background:var(--bg);color:var(--fg);font:1.0625rem/1.6 system-ui,sans-serif;overflow-wrap:break-word}
 a{color:var(--accent);text-underline-offset:.15em}
 h1,h2{font-family:Georgia,serif;line-height:1.2;font-weight:600}
 h1{font-size:2.2rem;margin:0 0 .5rem}
 h2{font-size:1.4rem;margin:2.75rem 0 1rem;padding-top:1.25rem;border-top:1px solid var(--line)}
-nav{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;padding:1.25rem 0 2.5rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-bottom:1.75rem;padding:.8rem 0;position:sticky;top:0;z-index:1;background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax)}
 nav a{text-decoration:none}
 nav a:hover{text-decoration:underline}
 .intro{display:flex;gap:2rem;align-items:center}
@@ -18,7 +18,7 @@ ul{padding-left:1.4rem}
 li{margin-bottom:.4rem}
 address{font-style:normal}
 footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem}
-@media(max-width:36rem){.intro{flex-direction:column;align-items:flex-start}}
+@media(max-width:36rem){nav{flex-wrap:nowrap;justify-content:space-between;gap:.5rem;font-size:clamp(.8rem,4.2vw,1rem)}.intro{flex-direction:column;align-items:flex-start}}
 .book{display:flex;gap:1.25rem;align-items:flex-start}
 .book img{width:7rem;height:auto;flex:none}
 .book p{margin:0}
