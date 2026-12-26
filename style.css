@@ -1,0 +1,30 @@
+:root{color-scheme:dark;--bg:#16191c;--fg:#e4e7e9;--muted:#a0a9b0;--line:#31373c;--accent:#f0949c}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0 auto;max-width:50rem;padding:0 1.25rem 3rem;background:var(--bg);color:var(--fg);font:1.0625rem/1.6 system-ui,sans-serif;overflow-wrap:break-word}
+a{color:var(--accent);text-underline-offset:.15em}
+h1,h2{font-family:Georgia,serif;line-height:1.2;font-weight:600}
+h1{font-size:2.2rem;margin:0 0 .5rem}
+h2{font-size:1.4rem;margin:2.75rem 0 1rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;padding:1.25rem 0 2.5rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.intro{display:flex;gap:2rem;align-items:center}
+.intro img{width:11rem;height:11rem;flex:none;border-radius:8px;object-fit:cover;object-position:62% 50%}
+.intro p{margin:0 0 .6rem}
+footer{color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}
+ul{padding-left:1.4rem}
+li{margin-bottom:.4rem}
+address{font-style:normal}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem}
+@media(max-width:36rem){.intro{flex-direction:column;align-items:flex-start}}
+.book{display:flex;gap:1.25rem;align-items:flex-start}
+.book img{width:7rem;height:auto;flex:none}
+.book p{margin:0}
+#background{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+footer{display:flex;justify-content:space-between;gap:1rem}
+#motion{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+#motion[hidden]{display:none}
+/* Dim the animation behind the text column so it stays readable */
+#background{--dim:rgb(0 0 0/.4);-webkit-mask-image:linear-gradient(90deg,#000 calc(50% - 36rem),var(--dim) calc(50% - 24rem),var(--dim) calc(50% + 24rem),#000 calc(50% + 36rem));mask-image:linear-gradient(90deg,#000 calc(50% - 36rem),var(--dim) calc(50% - 24rem),var(--dim) calc(50% + 24rem),#000 calc(50% + 36rem))}

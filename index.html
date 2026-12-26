@@ -1,3 +1,84 @@
----
-layout: front
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vignesh Narayanan</title>
+<meta name="description" content="Vignesh Narayanan, Assistant Professor in the AI Institute and the Department of Computer Science and Engineering at the University of South Carolina.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="background" aria-hidden="true"></canvas>
+<nav aria-label="Main">
+  <a href="#about">About</a>
+  <a href="#research">Research</a>
+  <a href="#book">Book</a>
+  <a href="#teaching">Teaching</a>
+  <a href="#contact">Contact</a>
+</nav>
+<main>
+<header class="intro">
+  <img src="photo.jpg" alt="Vignesh Narayanan" width="176" height="176">
+  <div>
+    <h1>Vignesh Narayanan</h1>
+    <p>Assistant Professor<br>AI Institute<br>Department of Computer Science and Engineering<br>University of South Carolina</p>
+    <p class="links">
+      <a href="mailto:vignar@sc.edu">Email</a>
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=rirGB10AAAAJ">Google Scholar</a>
+      <a href="https://linkedin.com/in/vignar">LinkedIn</a>
+      <a href="https://www.researchgate.net/profile/Vignesh-Narayanan">ResearchGate</a>
+    </p>
+  </div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p>I am an Assistant Professor in the AI Institute (AIISC) and the Department of Computer Science and Engineering at the University of South Carolina, and a core faculty member of the Carolina Autism and Neurodevelopment Research Center.</p>
+<p>Before joining USC in 2021, I was a postdoctoral research associate in Electrical and Systems Engineering at Washington University in St. Louis, affiliated with the <a href="https://www.ese.wustl.edu/~jsli/AMLab/Home.html">Applied Mathematics Lab</a> and the <a href="https://braindynamics.engineering.wustl.edu/">Brain Dynamics and Control Research Group</a>. I received my Ph.D. in Electrical Engineering from Missouri University of Science and Technology in 2017, advised by <a href="https://ece.mst.edu/people/faculty-directory/jagannathan-sarangapani/">Dr. Jagannathan Sarangapani</a>, my M.Tech. in Control Systems from the National Institute of Technology, Kurukshetra, and my B.Tech. in Electrical and Electronics Engineering from SASTRA University.</p>
+<p>I am an IEEE Senior Member (since 2023) and an Associate Editor of <em>IEEE Transactions on Neural Networks and Learning Systems</em> (since 2023) and <em>IEEE Transactions on Cybernetics</em> (since 2024).</p>
+<p>I lead the <a href="https://aidynsys.github.io/">Artificial Intelligence and Dynamical Systems (AIDynSys) Research Group</a>. To learn about our research projects, publications, team, and latest news, please visit the group website.</p>
+</section>
+
+<section id="research">
+<h2>Research interests</h2>
+<p>I am interested in how systems that change over time can be understood, predicted, and controlled, especially when we have limited data and only a partial model. My background is in control theory, and I work where it meets machine learning.</p>
+<p>Two questions run through most of my work. How can many agents, such as a team of robots, learn to act together safely when sensing, communication, and computation are limited? And how can we learn models from data that people can interpret and trust? I explore these questions in physical, chemical, biological, behavioral, and social systems.</p>
+</section>
+
+<section id="students">
+<h2>Prospective students</h2>
+<p>Information for students interested in joining the group, including current openings and how to apply, is on the <a href="https://aidynsys.github.io/openings.html">group openings page</a>.</p>
+</section>
+
+<section id="book">
+<h2>Book</h2>
+<div class="book">
+  <img src="book-cover.jpg" alt="Cover of Optimal Event-Triggered Control Using Adaptive Dynamic Programming">
+  <p><a href="https://www.routledge.com/Optimal-Event-Triggered-Control-Using-Adaptive-Dynamic-Programming/Jagannathan-Narayanan-Sahoo/li/book/9781032468655"><em>Optimal Event-Triggered Control Using Adaptive Dynamic Programming</em></a><br>Sarangapani Jagannathan, Vignesh Narayanan, and Avimanyu Sahoo<br>CRC Press, 2024</p>
+</div>
+</section>
+
+<section id="teaching">
+<h2>Teaching</h2>
+<p>I teach courses on neural networks, optimization, and algorithms at the undergraduate and graduate levels.</p>
+<ul>
+  <li>CSCE 584/790, Neural Networks and Their Applications: Fall 2021–2025</li>
+  <li>CSCE 590, Optimization: Spring 2022, 2024, 2026</li>
+  <li>CSCE 350H, Data Structures and Algorithms: Spring 2023, 2025</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<address>
+  <a href="mailto:vignar@sc.edu">vignar@sc.edu</a><br>
+  AI Institute, Room 514<br>
+  1112 Greene Street<br>
+  Columbia, SC 29208
+</address>
+</section>
+</main>
+<footer>Vignesh Narayanan <button id="motion" type="button" hidden>Pause background</button></footer>
+<script src="background.js"></script>
+</body>
+</html>
